@@ -1,0 +1,6 @@
+subscription_id = "f209c6b0-5f30-4365-945a-1e776121ebfe"
+rg_name         = "monitoring-rg"
+location        = "Denmark East"
+vnet_name       = "monitoring-vnet"
+subnet_name     = "monitoring-subnet"
+vm_name         = "vip-vm"
